@@ -1,10 +1,10 @@
 ## Flow การทำงานของ Website Pa Yang Online
+- [การเรียกใช้บริการช่างซ่อม](https://github.com/Criedes/SOA2019_Group6/wiki/Feature-1-:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%A1)
+- [การแชทสอบถามช่าง](https://github.com/Criedes/SOA2019_Group6/wiki/Feature-2-:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%8A%E0%B8%97%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%87)
+- [การสมัครเป็นช่าง](https://github.com/Criedes/SOA2019_Group6/wiki/Feature-3-:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%87)
+- [การเข้าสู่ระบบ](https://github.com/Criedes/SOA2019_Group6/wiki/Feature-4-:-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A)
+
+## Windows Diagram
 ![](https://camo.githubusercontent.com/397a72bf44c4271d41967ad0ee53d42e172ab840/68747470733a2f2f73636f6e74656e742e66626b6b372d322e666e612e666263646e2e6e65742f762f74312e31353735322d392f35303731353933375f323036363934313836303236333036395f363739383438333036393735303733383934345f6e2e6a70673f5f6e635f6361743d313130265f6e635f68743d73636f6e74656e742e66626b6b372d322e666e61266f683d3831353030353536336131393365363236653163376338393537383836626362266f653d354346423941324226646c3d31)
 
-### Home
-จะเป็นหน้าแรกที่ทั้ง Customer หรือ Mechanic เข้ามาเพื่อใช้บริการ
-- Customer
 
-- Mechanic
->สามารถลงทะเบียนเป็นช่างกับทางเว็บไซต์ได้เพื่อไปยัง Register Form\
->ถ้าลงทะเบียนไว้อยู่แล้วสามารถกด Login ได้เลย Login Form
