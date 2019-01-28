@@ -2,6 +2,7 @@
 
 ### สารบัญ
 - [เกี่ยวกับระบบ](https://github.com/Criedes/SOA2019_Group6/wiki/Pa---Yang-online)
+- [Flow ของระบบ](https://github.com/Criedes/SOA2019_Group6/wiki/Flow-of-Pa-Yang-Online)
 
 ### สมาชิก
 - [นายกิตติบุญ สัตบุษ 59070016](https://github.com/EvilMonarch)
