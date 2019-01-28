@@ -6,7 +6,7 @@
 2. ระบบจะแสดงหน้าสมัครสมาชิกซึ่งช่างจำเป็นต้องกรอกข้อมูลให้ครบทุกช่อง
 
 3. กดปุ่ม “สมัครสมาชิก”
-![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/02.png?alt=media&token=bf5789c6-c4ac-42dc-849a-33e2c567d894)
+![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/31.png?alt=media&token=8135b29d-a247-4bf7-a97a-edd2c7188aa6)
 
 4. หน้าสิ้นสุดการสมัครสมาชิก
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/04.png?alt=media&token=19337219-ef40-4768-8ba7-a74328e4606b)
