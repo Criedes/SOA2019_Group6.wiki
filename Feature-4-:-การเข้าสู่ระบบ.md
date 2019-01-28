@@ -7,7 +7,7 @@
 
 3. กดปุ่ม “เข้าสู่ระบบ”
 
-![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/002.png?alt=media&token=62c21a74-934a-47a3-abc4-ca51fefaeab1)
+![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/sd.png?alt=media&token=ddba7e94-adac-4bda-add7-5f8ac6a31743)
 
 4. เข้าสู่หน้าโปรไฟล์ช่าง
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/003.png?alt=media&token=681b95ae-84a8-468c-b418-80a35645df14)
