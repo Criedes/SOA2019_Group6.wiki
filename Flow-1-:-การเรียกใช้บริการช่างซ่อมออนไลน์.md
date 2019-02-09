@@ -38,6 +38,6 @@ Flow การทำงาน
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Post Customer information | `POST` `/mechanic/:id` `:id = mechanic no.`| Customer Information | MongoDB  |
+| Post Customer information | `POST` `/customerinfo/:id` `:id = mechanic no.`| Customer Information | MongoDB  |
 | Get Mechanic position | `GET` `/mechanic/:id/position` `:id = mechanic no.`| Mechanics | MongoDB  |
 
