@@ -3,7 +3,8 @@
 ![](https://img.live/images/2019/02/04/login_Flow.jpg)
 # Action
 ## Action: กรอกusernameและpasswordและเข้าสู่ระบบ
-Event | End Point | Service | Database |
+Event | End Point | Service | Database 
+----- | ----- | ----- | ----- |
 Send username and password | POST /mechanics | Login Service | MongoDB |
 
 1. เข้าสู่หน้าแรกของเว็บไซต์แล้วกดปุ่ม “หากสมัครแล้วเข้าสู่ระบบ”
