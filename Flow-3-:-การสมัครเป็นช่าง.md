@@ -15,3 +15,7 @@
 
 ## Detailed Actions
 - *Action*: ช่างกด Accept ตอนกรอกข้อมูลเพื่อยืนยันการสมัครเป็นช่าง
+
+Event | Endpoint URL | Service | Database
+--- | --- | --- | ---
+Register<br>Mechanics | POST<br>`/mechanics/:id/informaition` | Mechanics | MongoDB
