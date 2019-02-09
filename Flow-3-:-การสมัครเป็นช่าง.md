@@ -13,6 +13,5 @@
 4. หน้าสิ้นสุดการสมัครสมาชิก
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/04.png?alt=media&token=19337219-ef40-4768-8ba7-a74328e4606b)
 
-
-
-
+## Detailed Actions
+- *Action*: ช่างกด Accept ตอนกรอกข้อมูลเพื่อยืนยันการสมัครเป็นช่าง
