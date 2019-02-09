@@ -1,6 +1,6 @@
 ## การเรียกใช้บริการช่างซ่อม
 รายละเอียดขั้นตอนการทำงาน
-![](https://drive.google.com/uc?authuser=0&id=1QNW8_NUFZiwOSKw_296MR8IP6q5SIcGk&export=download)
+![](https://www.img.in.th/images/e03e4b2901da76c2254abe1ba02ce7e8.png)
 
 Flow การทำงาน
 1. เข้าสู่หน้าแรกของเว็บไซต์โดยหากต้องการเรียกใช้บริการจากช่างให้กดเลือกเมนูค้นหาช่างจาก Menu bar หรือด้านซ้ายของ banner ก็ได้เช่นกัน
@@ -39,5 +39,5 @@ Flow การทำงาน
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
 | Post Customer information | `POST` `/customerinfo`| Customer Information | MongoDB  |
-| Get Mechanic postion | `GET` `/mechanic/:id/position` `:id = mechanic no.`| Mechanics | MongoDB  |
+| Get Mechanic position | `GET` `/mechanic/:id/position` `:id = mechanic no.`| Mechanics | MongoDB  |
 
