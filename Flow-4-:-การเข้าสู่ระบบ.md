@@ -15,7 +15,11 @@
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/003.png?alt=media&token=681b95ae-84a8-468c-b418-80a35645df14)
 
 # Action
+## Action: รับค่าIDของช่างมา
+Event | End Point | Service | Database 
+-------- | -------- | -------- | -------- |
+Get mechanic number | `GET`  `/mechanics/:id` | Login Service | MongoDB |
 ## Action: กรอกusernameและpasswordและเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
-Send username and password | POST /mechanics | Login Service | MongoDB |
+Send username and password | `POST`  `/mechanics` | Login Service | MongoDB |
