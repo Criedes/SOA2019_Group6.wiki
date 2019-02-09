@@ -1,5 +1,6 @@
 ## การเรียกใช้บริการช่างซ่อม
 รายละเอียดขั้นตอนการทำงาน
+![](https://drive.google.com/uc?authuser=0&id=1QNW8_NUFZiwOSKw_296MR8IP6q5SIcGk&export=download)
 
 1. เข้าสู่หน้าแรกของเว็บไซต์โดยหากต้องการเรียกใช้บริการจากช่างให้กดเลือกเมนูค้นหาช่างจาก Menu bar หรือด้านซ้ายของ banner ก็ได้เช่นกัน
 ![](https://ndos.pro/uploads/142/4109/opynntbb3ihhrpzw.png)
