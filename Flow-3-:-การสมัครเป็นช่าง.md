@@ -20,7 +20,7 @@ Register<br>Mechanics | POST<br>`/mechanics/:id/informaition` | Mechanics | Mong
 
 ***
 
-
+## Flow การทำงาน
 1. เข้าสู่หน้าแรกของเว็บไซต์แล้วกดปุ่ม “สมัครเป็นช่าง”
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/01.png?alt=media&token=c8618a53-5fcb-400b-8ca1-18ab9bf3f67e)
 
