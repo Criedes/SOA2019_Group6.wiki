@@ -13,7 +13,7 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Update count customer| `Update /mechanics/:id/information/count`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
+| Update count customer| `Update customerinfo/:id/information/count`| Customer Information | MongoDB  |
 | Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 # Input and Output
@@ -50,7 +50,7 @@ Expect output:
 
 `Update /mechanics/:id/information/count`
 
-ตัวอย่าง  Update /mechanics/a5kei8d790fw09sdfsdf/information/count 
+ตัวอย่าง  Update /customerinfo/3tt04d75a4ad474c9b4b77bfcd743rty/information/count 
 
 Expect output: 
 ```
