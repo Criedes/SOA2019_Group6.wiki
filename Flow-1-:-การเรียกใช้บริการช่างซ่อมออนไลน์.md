@@ -38,7 +38,9 @@ Expect output:
 ```
 
 [  
-   "a5kei8d790fw09bvcoevc":{  
+   "a5kei8d790fw09bvcoevc":{
+      "username":"jameonline",
+      "password":"cf23df2207d99a74fbe169e3eba035e633b65d94",
       "garage_name":"Chang James Shop",
       "machanic_name":"Bratt Pitch",
       "coordinate":{  
@@ -59,6 +61,8 @@ Expect output:
       "status":"0"
    },
    "a5kei8d790fw09sdfsdf":{  
+      "username":"koonnatei",
+      "password":"cd33df2207d99a74fbe169e22ba035e633b65dow",
       "garage_name":"Koon Shop",
       "machanic_name":"Puncha Puns",
       "coordinate":{  
@@ -93,6 +97,8 @@ Expect output:
 {  
    "garage_name":"Koon Shop",
    "machanic_name":"Puncha Puns",
+   "username":"koonnatei",
+   "password":"cd33df2207d99a74fbe169e22ba035e633b65dow",
    "coordinate":{  
       "lat":29.77993213,
       "lng":12.09002313
