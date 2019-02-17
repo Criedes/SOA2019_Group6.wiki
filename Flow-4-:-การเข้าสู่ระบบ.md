@@ -10,7 +10,7 @@ Post username,password Mechanic | `GET`  `/mechanics/:id` | Login Service | Mong
 ## Action: กรอกusernameและpasswordและเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
-Send username and password | `POST`  `/mechanics` | Login Service | MongoDB |
+Send username and password | `GET`  `/mechanics/:id`  | Login Service | MongoDB |
 
 ### ข้อดี - ข้อเสียที่เลือกใช้ Database แบบ NoSQL
 **ข้อดี**
