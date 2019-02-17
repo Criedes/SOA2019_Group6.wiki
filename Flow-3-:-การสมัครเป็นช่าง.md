@@ -9,31 +9,17 @@ Event | Endpoint URL | Service | Database
 --- | --- | --- | ---
 Register<br>Mechanics | POST<br>`/mechanics/:id/informaition` | Mechanics | MongoDB
 
-Expect output: 
+Expect output: OK
 ```
-{  
-   "garage_name":"Koon Shop",
-   "machanic_name":"Puncha Puns",
-   "username":"koonnatei",
-   "password":"cd33df2207d99a74fbe169e22ba035e633b65dow",
-   "coordinate":{  
-      "lat":29.77993213,
-      "lng":12.09002313
-   },
-   "price":{  
-      "patch_rubber":30,
-      "change_rubber":320
-   },
-   "number_of_customer":2,
-   "address":"Ladkrabang, Bangkok",
-   "join_date":"11/1/2019",
-   "contact":{  
-      "tel":"099-2199999",
-      "line":"pun221"
-   },
-   "status":"1"
+{ 
+    "message" : "Updated"
 }
-
+```
+Expect output: Error response
+```
+{
+    "message" : "Cause of the error"
+}
 ```
 
 ### ข้อดี - ข้อเสียที่เลือกใช้ Database แบบ NoSQL
