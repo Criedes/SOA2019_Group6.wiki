@@ -6,7 +6,7 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Get Customer information| `GET /customerinfo/:id`<br>`:id = customer no.`| Customer Information | MongoDB  |
+| Get Customer information| `GET /customerinfo/:id`| Customer Information | MongoDB  |
 | Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 **Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
