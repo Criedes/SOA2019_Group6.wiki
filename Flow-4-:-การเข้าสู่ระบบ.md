@@ -6,7 +6,7 @@
 ## Action: รับค่าIDของช่างมา
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
-Post username,password Mechanic | `GET`  `/mechanics/:id` | Login Service | MongoDB |
+Post username,password Mechanic | `POST`  `/mechanics/login` | Login Service | MongoDB |
 ## Action: กรอกusernameและpasswordและเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
