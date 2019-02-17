@@ -6,16 +6,68 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Get Customer information| `GET /customerinfo/:id`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
-| Update state| `Update /mechanics/:id/state`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
+| Get Customer information| `GET /customerinfo/:id`<br>`:id = customer no.`| Customer Information | MongoDB  |
+| Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 **Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
 | Update count customer| `Update /mechanics/:id/information/count`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
-| Update state| `Update /mechanics/:id/state`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
+| Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
+# Input and Output
+***
+
+**Action: ช่างกด Accept เมื่อมีลูกค้าเรียกใช้บริการ**
+
+`GET /customerinfo/:id`
+
+ตัวอย่าง GET /customerinfo/3tt04d75a4ad474c9b4b77bfcd743rty
+
+Expect output: 
+```
+{
+    "id": "3tt04d75a4ad474c9b4b77bfcd743rty",
+    "name": "Alice Meliodas",
+    "username": "alicez",
+    "password": "er63df2207d99a74fbe169e22ba035e633b67iop"
+    "phone_number": "069-6969696"
+}
+
+```
+`Update /mechanics/:id/state`
+
+Expect output: 
+```
+{
+    "status" : "ฺBusy"
+}
+
+```
+
+**Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
+
+`Update /mechanics/:id/information/count`
+
+ตัวอย่าง  Update /mechanics/a5kei8d790fw09sdfsdf/information/count 
+
+Expect output: 
+```
+{  
+   "status" : "ฺsucceed"
+}
+
+```
+`Update /mechanics/:id/state`
+
+Expect output: 
+```
+{
+    "status" : "ฺFree"
+}
+
+```
 
 ### ข้อดี - ข้อเสียที่เลือกใช้ Database แบบ NoSQL
 **ข้อดี**
