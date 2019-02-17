@@ -1,19 +1,19 @@
 # ตอบรับการร้องขอบริการ
 รายละเอียดขั้นตอนการทำงาน
-![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/rrr.jpg?alt=media&token=5106caeb-aafc-44b4-8307-76de68b1272a)
+![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/sad.jpg?alt=media&token=f7bfa279-4670-4d9d-b805-aad0260440d5)
 
 **Action: ช่างกด Accept เมื่อมีลูกค้าเรียกใช้บริการ**
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Get Customer information| `GET /customerinfo/:id`| Customer Information | MongoDB  |
+| Get Customer information| `GET /customerinfo/:id` <br>`:id = customer no.`| Customer Information | MongoDB  |
 | Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 **Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Update count customer| `Update customerinfo/:id/information/count`| Customer Information | MongoDB  |
+| Update count customer| `Update Mechanics/:id/information/count` <br>`:id = mechanic no.`| Mechanics | MongoDB  |
 | Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 # Input and Output
@@ -38,6 +38,8 @@ Expect output:
 ```
 `Update /mechanics/:id/state`
 
+ตัวอย่าง Update /mechanics/a5kei8d790fw09sdfsdf/state
+
 Expect output: 
 ```
 {
@@ -50,7 +52,7 @@ Expect output:
 
 `Update /mechanics/:id/information/count`
 
-ตัวอย่าง  Update /customerinfo/3tt04d75a4ad474c9b4b77bfcd743rty/information/count 
+ตัวอย่าง  Update /mechanics/a5kei8d790fw09sdfsdf/information/count 
 
 Expect output: 
 ```
@@ -60,6 +62,8 @@ Expect output:
 
 ```
 `Update /mechanics/:id/state`
+
+ตัวอย่าง Update /mechanics/a5kei8d790fw09sdfsdf/state
 
 Expect output: 
 ```
