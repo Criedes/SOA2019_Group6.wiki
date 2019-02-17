@@ -6,16 +6,14 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Get Customer Position  | `GET /customerinfo/:id/position`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
 | Get Customer information| `GET /customerinfo/:id`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
-| Post Position Mechanic| `Post /mechanics/:id/position`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 | Update state| `Update /mechanics/:id/state`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 **Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Update count customer| `Update /mechanics/:id/information/count`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
+| Update count customer| `Update /mechanics/:id/information/count`<br>`:id = mechanic no.`| Customer Information | MongoDB  |
 | Update state| `Update /mechanics/:id/state`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 
