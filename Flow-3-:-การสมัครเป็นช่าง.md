@@ -9,6 +9,92 @@ Event | Endpoint URL | Service | Database
 --- | --- | --- | ---
 Register<br>Mechanics | POST<br>`/mechanics/:id/informaition` | Mechanics | MongoDB
 
+
+Expect output: 
+```
+
+[  
+   "a5kei8d790fw09bvcoevc":{
+      "username":"jameonline",
+      "password":"cf23df2207d99a74fbe169e3eba035e633b65d94",
+      "garage_name":"Chang James Shop",
+      "machanic_name":"Bratt Pitch",
+      "coordinate":{  
+         "lat":29.001993213,
+         "lng":18.09002313
+      },
+      "price":{  
+         "patch_rubber":90,
+         "change_rubber":120
+      },
+      "number_of_customer":20,
+      "address":"Khaosan Road, Bangkok",
+      "join_date":"12/1/2019",
+      "contact":{  
+         "tel":"099-9999999",
+         "line":"rubber01"
+      },
+      "status":"0"
+   },
+   "a5kei8d790fw09sdfsdf":{  
+      "username":"koonnatei",
+      "password":"cd33df2207d99a74fbe169e22ba035e633b65dow",
+      "garage_name":"Koon Shop",
+      "machanic_name":"Puncha Puns",
+      "coordinate":{  
+        "lat":29.77993213,
+         "lng":12.09002313
+      },
+     "price":{  
+         "patch_rubber":30,
+         "change_rubber":320
+      },
+      "number_of_customer":2,
+      "address":"Ladkrabang, Bangkok",
+      "join_date":"11/1/2019",
+      "contact":{  
+         "tel":"099-2199999",
+         "line":"pun221"
+      },
+      "status":"1"
+}
+]
+
+```
+
+**Action: เลือกช่างที่ต้องการใช้บริการ**
+
+`GET /mechanics/a5kei8d790fw09sdfsdf/information`
+
+เมื่อเข้าหน้าค้นหาช่าง :id จะเท่ากับ "a5kei8d790fw09sdfsdf"
+
+Expect output: 
+```
+{  
+   "garage_name":"Koon Shop",
+   "machanic_name":"Puncha Puns",
+   "username":"koonnatei",
+   "password":"cd33df2207d99a74fbe169e22ba035e633b65dow",
+   "coordinate":{  
+      "lat":29.77993213,
+      "lng":12.09002313
+   },
+   "price":{  
+      "patch_rubber":30,
+      "change_rubber":320
+   },
+   "number_of_customer":2,
+   "address":"Ladkrabang, Bangkok",
+   "join_date":"11/1/2019",
+   "contact":{  
+      "tel":"099-2199999",
+      "line":"pun221"
+   },
+   "status":"1"
+}
+
+```
+
 ### ข้อดี - ข้อเสียที่เลือกใช้ Database แบบ NoSQL
 **ข้อดี**
 1. เนื่องจากเว็บเราต้องการเน้นเรื่องความรวดเร็วในการใช้งานเป็นหลักเลยเลือกใช้ดาต้าเบสแบบ NoSQL เพื่อเข้ามาช่วยให้การ Read/Write ข้อมูลทำได้เร็วมากขึ้น
