@@ -22,7 +22,7 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Post Customer information | `POST` `/customerinfo/:id` `:id = mechanic no.`| Customer Information | MongoDB  |
+| Post Customer information | `POST` `/customerinfo/:id` `:id = mechanic no.`| Customers | MongoDB  |
 | Get Mechanic position | `GET` `/mechanics/:id/position` `:id = mechanic no.`| Mechanics | MongoDB  |
 
 # Input and Output
