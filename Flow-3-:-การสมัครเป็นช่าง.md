@@ -7,18 +7,18 @@
 
 Event | Endpoint URL | Service | Database
 --- | --- | --- | ---
-Register<br>Mechanics | POST<br>`/mechanics/:id/informaition` | Mechanics | MongoDB
+Register<br>Mechanics | POST<br>`/mechanics/register` | Mechanics | MongoDB
 
 Expect output: OK
 ```
 { 
-    "message" : "Updated"
+    "status" : "Registered"
 }
 ```
 Expect output: Error response
 ```
 {
-    "message" : "Cause of the error"
+    "status" : "Error"
 }
 ```
 
