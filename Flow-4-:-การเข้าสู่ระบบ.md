@@ -3,14 +3,70 @@
 ![](https://www.img.in.th/images/88fbb32ca946981a6ababec54f8d3c8d.png)
 
 # Action
-## Action: รับค่าIDของช่างมา
+## Action: กรอกusernameและpassword แล้วกดเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
 Post username,password Mechanic | `POST`  `/mechanics/login` | Login Service | MongoDB |
-## Action: กรอกusernameและpasswordและเข้าสู่ระบบ
+## Action: ดึงข้อมูลช่างมาแสดงหน้าโปรไฟล์
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
 Get Mechanic Information | `GET`  `/mechanics/:id`  | Mechanics | MongoDB |
+
+# Input and Output
+***
+
+**Action: กรอกusernameและpassword แล้วกดเข้าสู่ระบบ**
+
+`POST`  `/mechanics/login`
+
+Expect output: OK
+```
+{ 
+    "status" : "Login_Succeed"
+}
+```
+Expect output: Error response
+```
+{ 
+    "status" : "Login_Error"
+}
+```
+
+**Action: ดึงข้อมูลช่างมาแสดงหน้าโปรไฟล์**
+
+`GET /mechanics/:id/information`
+
+ตัวอย่าง GET /mechanics/a5kei8d790fw09bvcoevc/information
+
+Expect output: 
+```
+
+[  
+   "a5kei8d790fw09bvcoevc":{
+      "username":"jameonline",
+      "password":"cf23df2207d99a74fbe169e3eba035e633b65d94",
+      "garage_name":"Chang James Shop",
+      "machanic_name":"Bratt Pitch",
+      "coordinate":{  
+         "lat":29.001993213,
+         "lng":18.09002313
+      },
+      "price":{  
+         "patch_rubber":90,
+         "change_rubber":120
+      },
+      "number_of_customer":20,
+      "address":"Khaosan Road, Bangkok",
+      "join_date":"12/1/2019",
+      "contact":{  
+         "tel":"099-9999999",
+         "line":"rubber01"
+      },
+      "status":"0"
+   }
+]
+
+```
 
 ### ข้อดี - ข้อเสียที่เลือกใช้ Database แบบ NoSQL
 **ข้อดี**
