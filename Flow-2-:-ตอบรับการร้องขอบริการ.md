@@ -6,7 +6,7 @@
 
 | Event                    | End Point                                         | Service   | Database |
 |--------------------------|---------------------------------------------------|-----------|----------|
-| Get Customer information| `GET /customerinfo/:id` <br>`:id = customer no.`| Customer Information | MongoDB  |
+| Get Customer information| `GET /customer/:id` <br>`:id = customer no.`| Customer Information | MongoDB  |
 | Update status| `Update /mechanics/:id/status`<br>`:id = mechanic no.`| Mechanics | MongoDB  |
 
 **Action: ช่างกด Finish เมื่อบริการเสร็จสิ้น**
@@ -21,9 +21,9 @@
 
 **Action: ช่างกด Accept เมื่อมีลูกค้าเรียกใช้บริการ**
 
-`GET /customerinfo/:id`
+`GET /customer/:id`
 
-ตัวอย่าง GET /customerinfo/3tt04d75a4ad474c9b4b77bfcd743rty
+ตัวอย่าง GET /customer/3tt04d75a4ad474c9b4b77bfcd743rty
 
 Expect output: 
 ```
