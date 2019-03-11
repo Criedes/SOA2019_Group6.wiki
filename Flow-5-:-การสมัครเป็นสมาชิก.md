@@ -1,9 +1,9 @@
-## การสมัครเป็นช่าง
+## การสมัครเป็นสมาชิก
 รายละเอียดขั้นตอนการทำงาน
 ![](https://firebasestorage.googleapis.com/v0/b/checkin-class-itkmitl.appspot.com/o/Slide1.PNG?alt=media&token=25eda8aa-e66e-4500-b614-0f0a48af8944)
 
 ## Detailed Actions
-- *Action*: ช่างกด Accept ตอนกรอกข้อมูลเพื่อยืนยันการสมัครเป็นช่าง
+- *Action*: ช่างกด "สมัครสมาชิก" ตอนกรอกข้อมูลเพื่อยืนยันการสมัครเป็นสมาชิก
 
 Event | Endpoint URL | Service | Database
 --- | --- | --- | ---
