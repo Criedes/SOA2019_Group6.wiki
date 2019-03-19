@@ -17,18 +17,18 @@ Get Customer Information | `GET`  `/customer/:id`  | Customer Information | Mong
 
 **Action: กรอกusernameและpassword แล้วกดเข้าสู่ระบบ**
 
-`POST`  `/customer/login`
+`POST`  `/api/login`
 
 Expect output: OK
 ```
 { 
-    "status" : "Login_Succeed"
+    "success" : true
 }
 ```
 Expect output: Error response
 ```
 { 
-    "status" : "Login_Error"
+    "success" : false
 }
 ```
 
