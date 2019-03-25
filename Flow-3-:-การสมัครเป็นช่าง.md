@@ -12,13 +12,13 @@ Register<br>Mechanics | POST<br>`/mechanics/register` | Mechanics | MongoDB
 Expect output: OK
 ```
 { 
-    "status" : "Registered"
+    "success" : true
 }
 ```
 Expect output: Error response
 ```
 {
-    "status" : "Error"
+    "success" : false
 }
 ```
 
