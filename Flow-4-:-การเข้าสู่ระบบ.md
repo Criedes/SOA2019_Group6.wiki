@@ -6,7 +6,7 @@
 ## Action: กรอกusernameและpassword แล้วกดเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
-Post username,password Mechanic | `POST`  `/mechanics/login` | Login Service | MongoDB |
+Post username,password Mechanic | `POST`  `/mechanic/login` | Login Service | MongoDB |
 ## Action: ดึงข้อมูลช่างมาแสดงหน้าโปรไฟล์
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
