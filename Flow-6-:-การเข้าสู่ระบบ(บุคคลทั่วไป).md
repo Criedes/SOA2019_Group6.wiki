@@ -6,7 +6,7 @@
 ## Action: กรอกusernameและpassword แล้วกดเข้าสู่ระบบ
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
-Post username,password Customer | `POST`  `/api /login` | Login Service | MongoDB |
+Post username,password Customer | `POST`  `/api/customer/login` | Login Service | MongoDB |
 ## Action: ดึงข้อมูลสมาชิกมาแสดงหน้าโปรไฟล์
 Event | End Point | Service | Database 
 -------- | -------- | -------- | -------- |
